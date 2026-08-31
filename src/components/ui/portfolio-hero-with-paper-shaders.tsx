@@ -237,7 +237,9 @@ export default function ResumePage() {
         </div>
 
         {/* Footer Info Row */}
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 text-[10px] sm:text-xs text-neutral-700 dark:text-neutral-400 font-medium pt-3 border-t border-neutral-300 dark:border-neutral-800/80 flex-shrink-0">
+        <div className={`flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 text-[10px] sm:text-xs font-medium px-5 py-3 sm:px-6 md:px-12 md:py-3 lg:px-14 lg:py-3 border-t flex-shrink-0 transition-colors ${
+          isDarkMode ? "border-neutral-700 bg-black/80 text-neutral-400" : "border-neutral-200 bg-white/80 text-neutral-600"
+        }`}>
           <span>{currentContent.footer_edu}</span>
           <span className="text-black dark:text-neutral-200 font-semibold">{currentContent.footer_status}</span>
         </div>

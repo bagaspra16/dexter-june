@@ -183,14 +183,14 @@ export default function ContactPage() {
         </div>
 
         {/* Footer Navigation */}
-        <div className="pt-3 border-t border-neutral-300 dark:border-neutral-800/80 flex-shrink-0">
-          <div className="flex space-x-4 text-xs text-neutral-800 dark:text-neutral-400 font-medium">
-            <Link href="/" className="hover:text-black dark:hover:text-white transition-colors">{t.nav.home}</Link>
-            <span className="text-neutral-400 dark:text-neutral-700">•</span>
-            <Link href="/about" className="hover:text-black dark:hover:text-white transition-colors">{t.nav.about}</Link>
-            <span className="text-neutral-400 dark:text-neutral-700">•</span>
-            <Link href="/projects" className="hover:text-black dark:hover:text-white transition-colors">{t.nav.projects}</Link>
-          </div>
+        <div className={`flex-shrink-0 px-5 py-3 sm:px-6 sm:py-3 md:px-12 md:py-3 lg:px-14 lg:py-3 border-t flex items-center space-x-4 text-xs font-medium transition-colors ${
+          isDarkMode ? "border-neutral-700 bg-black/80 text-neutral-300" : "border-neutral-200 bg-white/80 text-neutral-600"
+        }`}>
+          <Link href="/" className="hover:text-black dark:hover:text-white transition-colors">{t.nav.home}</Link>
+          <span className="text-neutral-400 dark:text-neutral-600">•</span>
+          <Link href="/about" className="hover:text-black dark:hover:text-white transition-colors">{t.nav.about}</Link>
+          <span className="text-neutral-400 dark:text-neutral-600">•</span>
+          <Link href="/projects" className="hover:text-black dark:hover:text-white transition-colors">{t.nav.projects}</Link>
         </div>
       </div>
 
