@@ -121,19 +121,20 @@ export default function ContactPage() {
     >
       {/* Left Panel - Spacious Vertically Centered Layout */}
       <div
-        className={`w-full md:w-1/2 p-5 sm:p-6 md:p-12 lg:p-14 flex flex-col justify-between relative z-10 h-[calc(100vh-3.5rem)] max-h-[calc(100vh-3.5rem)] overflow-y-auto md:overflow-hidden md:border-r transition-colors duration-500 ${
+        className={`w-full md:w-1/2 flex flex-col relative z-10 h-[calc(100vh-3.5rem)] max-h-[calc(100vh-3.5rem)] md:border-r transition-colors duration-500 ${
           isDarkMode ? "bg-black/70 md:bg-transparent backdrop-blur-sm md:backdrop-blur-none border-neutral-800 md:border-neutral-800"
           : "bg-white/70 md:bg-transparent backdrop-blur-sm md:backdrop-blur-none border-neutral-200 md:border-neutral-200"
         }`}
       >
-        <div className="flex items-center flex-shrink-0">
+        <div className="flex items-center flex-shrink-0 px-5 pt-5 sm:px-6 sm:pt-6 md:px-12 md:pt-12 lg:px-14 lg:pt-14">
           <h1 className="text-xs uppercase tracking-widest text-black dark:text-neutral-400 font-bold">
             {t.contact.tag}
           </h1>
         </div>
 
-        {/* Center Main Body - Vertically Centered */}
-        <div className="my-auto py-2 flex flex-col justify-center space-y-5 w-full">
+        {/* Center Main Body - Scrollable */}
+        <div className="flex-1 overflow-y-auto min-h-0 px-5 pb-2 sm:px-6 md:px-12 lg:px-14">
+          <div className="my-auto py-2 flex flex-col justify-center space-y-5 w-full">
           <div>
             <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold tracking-tight text-black dark:text-white mb-2">
               {t.contact.title_dexter}
@@ -182,7 +183,9 @@ export default function ContactPage() {
           </div>
         </div>
 
-        {/* Footer Navigation */}
+        </div>
+
+        {/* Footer Navigation - Fixed at bottom */}
         <div className={`flex-shrink-0 px-5 py-3 sm:px-6 sm:py-3 md:px-12 md:py-3 lg:px-14 lg:py-3 border-t flex items-center space-x-4 text-xs font-medium transition-colors ${
           isDarkMode ? "border-neutral-700 bg-black/80 text-neutral-300" : "border-neutral-200 bg-white/80 text-neutral-600"
         }`}>

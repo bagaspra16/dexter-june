@@ -45,13 +45,13 @@ export default function ProjectsPage() {
     >
       {/* Left Panel - Expansive Showcase Viewport */}
       <div
-        className={`w-full md:w-1/2 p-4 sm:p-5 md:p-9 lg:p-11 flex flex-col justify-between relative z-10 h-[calc(100vh-3.5rem)] max-h-[calc(100vh-3.5rem)] overflow-y-auto md:overflow-hidden md:border-r transition-colors duration-500 ${
+        className={`w-full md:w-1/2 flex flex-col relative z-10 h-[calc(100vh-3.5rem)] max-h-[calc(100vh-3.5rem)] md:border-r transition-colors duration-500 ${
           isDarkMode ? "bg-black/70 md:bg-transparent backdrop-blur-sm md:backdrop-blur-none border-neutral-800 md:border-neutral-800"
           : "bg-white/70 md:bg-transparent backdrop-blur-sm md:backdrop-blur-none border-neutral-200 md:border-neutral-200"
         }`}
       >
-        {/* Top Header Row & Project Switcher Tabs */}
-        <div className="flex-shrink-0 space-y-2 mb-2">
+        {/* Top Header Row & Project Switcher Tabs - Fixed */}
+        <div className="flex-shrink-0 space-y-2 mb-2 px-4 pt-4 pb-1 sm:px-5 sm:pt-5 sm:pb-1 md:px-9 md:pt-9 md:pb-2 lg:px-11 lg:pt-11 lg:pb-2">
           <div className="flex items-center justify-between">
             <h1 className="text-xs uppercase tracking-widest text-black dark:text-neutral-400 font-bold">
               {t.projects.tag}
@@ -92,8 +92,8 @@ export default function ProjectsPage() {
           </div>
         </div>
 
-        {/* Main Stage with Large, True-to-Proportion Showcase Mockup Card */}
-        <div className="flex-1 overflow-y-auto no-scrollbar space-y-3.5 pr-1 py-1 min-h-0">
+        {/* Main Stage - Scrollable */}
+        <div className="flex-1 overflow-y-auto no-scrollbar space-y-3.5 min-h-0 px-4 pb-2 sm:px-5 md:px-9 lg:px-11">
           {/* Large, Well-Proportioned Mockup Viewport */}
           <div className="relative group rounded-lg overflow-hidden border border-neutral-300 dark:border-neutral-800 w-full aspect-[16/9] min-h-[240px] sm:min-h-[280px] md:min-h-[300px] bg-neutral-950 flex-shrink-0 shadow-md">
             <Image
@@ -184,7 +184,7 @@ export default function ProjectsPage() {
           </div>
         </div>
 
-        {/* Footer Navigation */}
+        {/* Footer Navigation - Fixed at bottom */}
         <div className={`flex-shrink-0 px-4 py-3 sm:px-5 sm:py-3 md:px-9 md:py-3 lg:px-11 lg:py-3 border-t flex items-center space-x-4 text-xs font-medium transition-colors ${
           isDarkMode ? "border-neutral-700 bg-black/80 text-neutral-300" : "border-neutral-200 bg-white/80 text-neutral-600"
         }`}>
