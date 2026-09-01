@@ -35,7 +35,7 @@ export default function AboutPage() {
 
   return (
     <div
-      className={`relative h-screen max-h-screen overflow-hidden flex flex-col md:flex-row transition-colors duration-500 pt-14 ${
+      className={`relative h-[100dvh] max-h-[100dvh] overflow-hidden flex flex-col md:flex-row transition-colors duration-500 pt-14 ${
         isDarkMode ? "md:bg-black text-white" : "md:bg-neutral-100 text-black"
       }`}
       style={{ fontFamily: "var(--font-mono), monospace" }}
@@ -43,7 +43,7 @@ export default function AboutPage() {
     >
       {/* Left Panel - Spacious Vertically Centered Layout */}
       <div
-        className={`w-full md:w-1/2 flex flex-col relative z-10 h-[calc(100vh-3.5rem)] max-h-[calc(100vh-3.5rem)] md:border-r transition-colors duration-500 ${
+        className={`w-full md:w-1/2 flex flex-col relative z-10 flex-1 md:flex-none md:w-1/2 md:h-[calc(100dvh-3.5rem)] md:max-h-[calc(100dvh-3.5rem)] md:border-r transition-colors duration-500 ${
           isDarkMode ? "bg-black/70 md:bg-transparent backdrop-blur-sm md:backdrop-blur-none border-neutral-800 md:border-neutral-800"
           : "bg-white/70 md:bg-transparent backdrop-blur-sm md:backdrop-blur-none border-neutral-200 md:border-neutral-200"
         }`}
@@ -56,8 +56,8 @@ export default function AboutPage() {
         </div>
 
         {/* Center Main Body - Scrollable */}
-        <div className="flex-1 overflow-y-auto p-5 sm:p-6 md:px-12 md:py-2 lg:px-14 lg:py-2">
-          <div className="space-y-4">
+        <div className="flex-1 overflow-y-auto min-h-0 p-5 sm:p-6 md:px-12 md:py-2 lg:px-14 lg:py-2 flex flex-col">
+          <div className="space-y-4 flex-1 flex flex-col justify-center">
             <div>
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-black dark:text-white mb-1.5">
                 {t.about.title}
@@ -126,7 +126,7 @@ export default function AboutPage() {
       </div>
 
       {/* Right Panel - Shader */}
-      <div className="fixed inset-0 z-0 md:relative md:inset-auto w-full md:w-1/2 h-full md:h-[calc(100vh-3.5rem)] bg-black" suppressHydrationWarning>
+      <div className="fixed inset-0 z-0 md:relative md:inset-auto w-full md:w-1/2 h-full md:h-[calc(100dvh-3.5rem)] bg-black" suppressHydrationWarning>
         <Dithering
           style={{ height: "100%", width: "100%" }}
           colorBack={isDarkMode ? "hsl(0, 0%, 0%)" : "hsl(0, 0%, 95%)"}
