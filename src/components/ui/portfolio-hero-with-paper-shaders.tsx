@@ -81,8 +81,8 @@ export default function ResumePage() {
         </div>
 
         {/* Center Main Stage - Scrollable */}
-        <div className="flex-1 overflow-y-auto min-h-0 px-5 pb-2 sm:px-6 md:px-12 lg:px-14">
-          <div className="my-auto py-2 flex flex-col justify-center space-y-4 w-full">
+        <div className="flex-1 overflow-y-auto min-h-0 px-5 pb-2 sm:px-6 md:px-12 lg:px-14 flex flex-col">
+          <div className="py-2 flex flex-col justify-center flex-1 space-y-4 w-full">
           {/* Main Large Title with Snug Inline Editable Field */}
           <div className="relative">
             {/* Name line: editable first-name inline + static last name */}
